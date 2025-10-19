@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Hiragana ZA-row</title>
+  <style>
+    body { font-family: "Hiragino Kaku Gothic Pro", "Meiryo", sans-serif; }
+    table { border-collapse: collapse; margin: 40px auto; font-size: 2.5rem; text-align: center; background-color: #fff8dc; border-radius: 10px; overflow: hidden; }
+    th, td { border: 1px solid #aaa; padding: 20px; cursor: pointer; transition: background-color 0.3s; }
+    td:hover { background-color: #ffee58; }
+  </style>
+</head>
+<body>
+  <table>
+  <thead>
+       <tr>
+        <th>sa</th>
+        <th>shi</th>
+        <th>su</th>
+        <th>se</th>
+        <th>so</th>
+          </thead>
+         
+      </tr>
+
+      <tbody><td data-sound="sa">さ</td>
+        <td data-sound="shi">し</td>
+        <td data-sound="su">す</td>
+        <td data-sound="se">せ</td>
+        <td data-sound="so">そ</td> </tbody>
+    
+      <thead>
+        <tr>
+          <th>za</th>
+          <th>ji</th>
+          <th>zu</th>
+          <th>ze</th>
+          <th>zo</th>
+            
+          </tr> 
+    </thead>
+   
+    <tbody><tr><td data-sound="za">ざ</td><td data-sound="ji">じ</td><td data-sound="zu">ず</td><td data-sound="ze">ぜ</td><td data-sound="zo">ぞ</td></tr></tbody>
+  </table>
+  <audio id="sa" src="https://raw.githubusercontent.com/digitaIfabric/japanese/master/Hiragana-Samples/%E3%81%95.mp3"></audio>
+  <audio id="shi" src="https://raw.githubusercontent.com/digitaIfabric/japanese/master/Hiragana-Samples/%E3%81%97.mp3"></audio>
+  <audio id="su" src="https://raw.githubusercontent.com/digitaIfabric/japanese/master/Hiragana-Samples/%E3%81%99.mp3"></audio>
+  <audio id="se" src="https://raw.githubusercontent.com/digitaIfabric/japanese/master/Hiragana-Samples/%E3%81%9B.mp3"></audio>
+  <audio id="so" src="https://raw.githubusercontent.com/digitaIfabric/japanese/master/Hiragana-Samples/%E3%81%9D.mp3"></audio>
+  <audio id="za" src="https://raw.githubusercontent.com/Kuuuube/kana-quiz-sounds/master/audio/0/za.mp3"></audio>
+  <audio id="ji" src="https://raw.githubusercontent.com/Kuuuube/kana-quiz-sounds/master/audio/0/ji.mp3"></audio>
+  <audio id="zu" src="https://raw.githubusercontent.com/Kuuuube/kana-quiz-sounds/master/audio/0/zu.mp3"></audio>
+  <audio id="ze" src="https://raw.githubusercontent.com/Kuuuube/kana-quiz-sounds/master/audio/0/ze.mp3"></audio>
+  <audio id="zo" src="https://raw.githubusercontent.com/Kuuuube/kana-quiz-sounds/master/audio/0/zo.mp3"></audio>
+  <script>
+    document.querySelectorAll('td[data-sound]').forEach(c => c.onclick = () => { const a=document.getElementById(c.dataset.sound); if(a){a.currentTime=0;a.play();}});
+  </script>
+</body>
+</html>
